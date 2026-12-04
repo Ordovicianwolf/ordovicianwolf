@@ -4,7 +4,7 @@ Accountant in Tanzania, building the finance tools I wish I had.
 <!-- BIO: replace these two lines with your own -->
 I turn the spreadsheets and workarounds of everyday accounting work into small, reliable apps.
 
-Tanzania · Python · SQLite · Excel · Tally
+**Open to accounting and finance roles.** · Python · SQLite · Excel · Tally
 
 ---
 
