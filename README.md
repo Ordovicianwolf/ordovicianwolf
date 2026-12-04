@@ -4,7 +4,7 @@ Accountant in Tanzania, building the finance tools I wish I had.
 <!-- BIO: replace these two lines with your own -->
 I turn the spreadsheets and workarounds of everyday accounting work into small, reliable apps.
 
-[askaccounting.co.tz](https://askaccounting.co.tz) · Tanzania · Python · SQLite · Excel · Tally
+Tanzania · Python · SQLite · Excel · Tally
 
 ---
 
@@ -31,6 +31,6 @@ A Windows app that sits beside Tally and rebuilds a clean, bill-by-bill creditor
 
 ## Get in touch
 
-- Website: [askaccounting.co.tz](https://askaccounting.co.tz)
+- GitHub: [@Ordovicianwolf](https://github.com/Ordovicianwolf)
 - LinkedIn: <!-- add your LinkedIn URL --> *coming soon*
 - Issues and ideas for Creditors Ledger: open an issue on [its repository](https://github.com/Ordovicianwolf/creditors-ledger/issues)
